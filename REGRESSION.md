@@ -13,3 +13,7 @@ Select a tutorial from the database section. Check that its first steps build a 
 ## Language labels
 
 Pick two tutorials in the same category with different language tags. Compare each tag with the first source file in its linked example.
+
+## Duplicate resources
+
+Compare links in one category after removing tracking parameters. Review matches for duplicate entries while keeping distinct chapters separate.
