@@ -5,3 +5,7 @@ See [README.md](./README.md) for project context. Use a local test environment a
 ## Category navigation
 
 Choose the first and last categories in the contents list. Open each link in GitHub preview and check that it lands on its own heading.
+
+## Tutorial scope
+
+Select a tutorial from the database section. Check that its first steps build a database component and that the final chapter still contains the promised implementation.
