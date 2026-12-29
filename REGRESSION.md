@@ -1,0 +1,7 @@
+# build-your-own-x regression checks
+
+See [README.md](./README.md) for project context. Use a local test environment and disposable data. These manual scenarios describe expected behavior. Record any mismatch with the revision and the smallest input that reproduces it.
+
+## Category navigation
+
+Choose the first and last categories in the contents list. Open each link in GitHub preview and check that it lands on its own heading.
