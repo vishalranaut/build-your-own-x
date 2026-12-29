@@ -17,3 +17,7 @@ Pick two tutorials in the same category with different language tags. Compare ea
 ## Duplicate resources
 
 Compare links in one category after removing tracking parameters. Review matches for duplicate entries while keeping distinct chapters separate.
+
+## Archived tutorials
+
+Follow a link that redirects. Check for the original tutorial title and code samples at the destination. Flag a generic landing page even if it returns HTTP 200.
